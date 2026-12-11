@@ -1,4 +1,1060 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "BalCCon 2020",
+          "path": "competitions/balccon/2020",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-001",
+                  "name": "heapmailer",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/001-heapmailer",
+                  "slug": "001-heapmailer"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-002",
+                  "name": "iotgrill",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/002-iotgrill",
+                  "slug": "002-iotgrill"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-003",
+                  "name": "mindgames_1336",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/003-mindgames-1336",
+                  "slug": "003-mindgames-1336"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-004",
+                  "name": "mindgames_1337",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/004-mindgames-1337",
+                  "slug": "004-mindgames-1337"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-005",
+                  "name": "mindgames_1338",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/005-mindgames-1338",
+                  "slug": "005-mindgames-1338"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/balccon/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        }
+      ],
+      "id": "balccon",
+      "name": "BalCCon",
+      "path": "competitions/balccon"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "GlacierCTF 2022",
+          "path": "competitions/glacierctf/2022",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2022-main-crypto-001",
+                  "name": "ChaCha60",
+                  "path": "competitions/glacierctf/2022/rounds/main/crypto/001-chacha60",
+                  "slug": "001-chacha60"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2022-main-crypto-002",
+                  "name": "CryptoShop",
+                  "path": "competitions/glacierctf/2022/rounds/main/crypto/002-cryptoshop",
+                  "slug": "002-cryptoshop"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2022-main-crypto-003",
+                  "name": "SimpleCrypto",
+                  "path": "competitions/glacierctf/2022/rounds/main/crypto/003-simplecrypto",
+                  "slug": "003-simplecrypto"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2022-main-crypto-004",
+                  "name": "StrangeLetters",
+                  "path": "competitions/glacierctf/2022/rounds/main/crypto/004-strangeletters",
+                  "slug": "004-strangeletters"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2022-main-crypto-005",
+                  "name": "Unpredictable",
+                  "path": "competitions/glacierctf/2022/rounds/main/crypto/005-unpredictable",
+                  "slug": "005-unpredictable"
+                },
+                {
+                  "category": "hardware",
+                  "id": "glacierctf-2022-main-hardware-001",
+                  "name": "StackMath",
+                  "path": "competitions/glacierctf/2022/rounds/main/hardware/001-stackmath",
+                  "slug": "001-stackmath"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2022-main-pwn-001",
+                  "name": "Filer",
+                  "path": "competitions/glacierctf/2022/rounds/main/pwn/001-filer",
+                  "slug": "001-filer"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2022-main-pwn-002",
+                  "name": "break_the_calculator",
+                  "path": "competitions/glacierctf/2022/rounds/main/pwn/002-break-the-calculator",
+                  "slug": "002-break-the-calculator"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2022-main-pwn-003",
+                  "name": "old_dayz",
+                  "path": "competitions/glacierctf/2022/rounds/main/pwn/003-old-dayz",
+                  "slug": "003-old-dayz"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2022-main-rev-001",
+                  "name": "Sandboxer",
+                  "path": "competitions/glacierctf/2022/rounds/main/rev/001-sandboxer",
+                  "slug": "001-sandboxer"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2022-main-rev-002",
+                  "name": "Wats_up",
+                  "path": "competitions/glacierctf/2022/rounds/main/rev/002-wats-up",
+                  "slug": "002-wats-up"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2022-main-web-001",
+                  "name": "GlacierTopNews",
+                  "path": "competitions/glacierctf/2022/rounds/main/web/001-glaciertopnews",
+                  "slug": "001-glaciertopnews"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2022-main-web-002",
+                  "name": "RCE-as-a-Service-1",
+                  "path": "competitions/glacierctf/2022/rounds/main/web/002-rce-as-a-service-1",
+                  "slug": "002-rce-as-a-service-1"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2022-main-web-003",
+                  "name": "RCE-as-a-Service-2",
+                  "path": "competitions/glacierctf/2022/rounds/main/web/003-rce-as-a-service-2",
+                  "slug": "003-rce-as-a-service-2"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/glacierctf/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "GlacierCTF 2023",
+          "path": "competitions/glacierctf/2023",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "blockchain",
+                  "id": "glacierctf-2023-main-blockchain-001",
+                  "name": "ChairLift",
+                  "path": "competitions/glacierctf/2023/rounds/main/blockchain/001-chairlift",
+                  "slug": "001-chairlift"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "glacierctf-2023-main-blockchain-002",
+                  "name": "GlacierCoin",
+                  "path": "competitions/glacierctf/2023/rounds/main/blockchain/002-glaciercoin",
+                  "slug": "002-glaciercoin"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "glacierctf-2023-main-blockchain-003",
+                  "name": "GlacierVault",
+                  "path": "competitions/glacierctf/2023/rounds/main/blockchain/003-glaciervault",
+                  "slug": "003-glaciervault"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "glacierctf-2023-main-blockchain-004",
+                  "name": "The_Council_of_Apes",
+                  "path": "competitions/glacierctf/2023/rounds/main/blockchain/004-the-council-of-apes",
+                  "slug": "004-the-council-of-apes"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2023-main-crypto-001",
+                  "name": "ARISAI",
+                  "path": "competitions/glacierctf/2023/rounds/main/crypto/001-arisai",
+                  "slug": "001-arisai"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2023-main-crypto-002",
+                  "name": "Glacier_Spirit",
+                  "path": "competitions/glacierctf/2023/rounds/main/crypto/002-glacier-spirit",
+                  "slug": "002-glacier-spirit"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2023-main-crypto-003",
+                  "name": "Missing_Bits",
+                  "path": "competitions/glacierctf/2023/rounds/main/crypto/003-missing-bits",
+                  "slug": "003-missing-bits"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2023-main-crypto-004",
+                  "name": "SLCG",
+                  "path": "competitions/glacierctf/2023/rounds/main/crypto/004-slcg",
+                  "slug": "004-slcg"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2023-main-crypto-005",
+                  "name": "Shuffled_AES",
+                  "path": "competitions/glacierctf/2023/rounds/main/crypto/005-shuffled-aes",
+                  "slug": "005-shuffled-aes"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2023-main-crypto-006",
+                  "name": "Walking_to_the_Sea_Side",
+                  "path": "competitions/glacierctf/2023/rounds/main/crypto/006-walking-to-the-sea-side",
+                  "slug": "006-walking-to-the-sea-side"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2023-main-misc-001",
+                  "name": "Avatar",
+                  "path": "competitions/glacierctf/2023/rounds/main/misc/001-avatar",
+                  "slug": "001-avatar"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2023-main-misc-002",
+                  "name": "Glacier_Military_Daemon",
+                  "path": "competitions/glacierctf/2023/rounds/main/misc/002-glacier-military-daemon",
+                  "slug": "002-glacier-military-daemon"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2023-main-misc-003",
+                  "name": "IcyRiffs",
+                  "path": "competitions/glacierctf/2023/rounds/main/misc/003-icyriffs",
+                  "slug": "003-icyriffs"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2023-main-misc-004",
+                  "name": "Silent_Snake",
+                  "path": "competitions/glacierctf/2023/rounds/main/misc/004-silent-snake",
+                  "slug": "004-silent-snake"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2023-main-pwn-001",
+                  "name": "35_Shades_of_Wasm",
+                  "path": "competitions/glacierctf/2023/rounds/main/pwn/001-35-shades-of-wasm",
+                  "slug": "001-35-shades-of-wasm"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2023-main-pwn-002",
+                  "name": "FunChannel",
+                  "path": "competitions/glacierctf/2023/rounds/main/pwn/002-funchannel",
+                  "slug": "002-funchannel"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2023-main-pwn-003",
+                  "name": "Glacier_Rating",
+                  "path": "competitions/glacierctf/2023/rounds/main/pwn/003-glacier-rating",
+                  "slug": "003-glacier-rating"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2023-main-pwn-004",
+                  "name": "Los_ifier",
+                  "path": "competitions/glacierctf/2023/rounds/main/pwn/004-los-ifier",
+                  "slug": "004-los-ifier"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2023-main-pwn-005",
+                  "name": "Secure_Password_Storage",
+                  "path": "competitions/glacierctf/2023/rounds/main/pwn/005-secure-password-storage",
+                  "slug": "005-secure-password-storage"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2023-main-pwn-006",
+                  "name": "Write_Byte_Where",
+                  "path": "competitions/glacierctf/2023/rounds/main/pwn/006-write-byte-where",
+                  "slug": "006-write-byte-where"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2023-main-pwn-007",
+                  "name": "flipper",
+                  "path": "competitions/glacierctf/2023/rounds/main/pwn/007-flipper",
+                  "slug": "007-flipper"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2023-main-rev-001",
+                  "name": "Password_recovery",
+                  "path": "competitions/glacierctf/2023/rounds/main/rev/001-password-recovery",
+                  "slug": "001-password-recovery"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2023-main-rev-002",
+                  "name": "RPGO",
+                  "path": "competitions/glacierctf/2023/rounds/main/rev/002-rpgo",
+                  "slug": "002-rpgo"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2023-main-rev-003",
+                  "name": "SOP",
+                  "path": "competitions/glacierctf/2023/rounds/main/rev/003-sop",
+                  "slug": "003-sop"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2023-main-rev-004",
+                  "name": "Skilift",
+                  "path": "competitions/glacierctf/2023/rounds/main/rev/004-skilift",
+                  "slug": "004-skilift"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2023-main-web-001",
+                  "name": "Glacier_Exchange",
+                  "path": "competitions/glacierctf/2023/rounds/main/web/001-glacier-exchange",
+                  "slug": "001-glacier-exchange"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2023-main-web-002",
+                  "name": "Peak",
+                  "path": "competitions/glacierctf/2023/rounds/main/web/002-peak",
+                  "slug": "002-peak"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2023-main-web-003",
+                  "name": "WhereIsTheScope",
+                  "path": "competitions/glacierctf/2023/rounds/main/web/003-whereisthescope",
+                  "slug": "003-whereisthescope"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/glacierctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "GlacierCTF 2024",
+          "path": "competitions/glacierctf/2024",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "blockchain",
+                  "id": "glacierctf-2024-main-blockchain-001",
+                  "name": "Arctic_Vault",
+                  "path": "competitions/glacierctf/2024/rounds/main/blockchain/001-arctic-vault",
+                  "slug": "001-arctic-vault"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "glacierctf-2024-main-blockchain-002",
+                  "name": "Frozymarket",
+                  "path": "competitions/glacierctf/2024/rounds/main/blockchain/002-frozymarket",
+                  "slug": "002-frozymarket"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "glacierctf-2024-main-blockchain-003",
+                  "name": "drainme",
+                  "path": "competitions/glacierctf/2024/rounds/main/blockchain/003-drainme",
+                  "slug": "003-drainme"
+                },
+                {
+                  "category": "blockchain",
+                  "id": "glacierctf-2024-main-blockchain-004",
+                  "name": "voteme",
+                  "path": "competitions/glacierctf/2024/rounds/main/blockchain/004-voteme",
+                  "slug": "004-voteme"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2024-main-crypto-001",
+                  "name": "AES_Overdrive",
+                  "path": "competitions/glacierctf/2024/rounds/main/crypto/001-aes-overdrive",
+                  "slug": "001-aes-overdrive"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2024-main-crypto-002",
+                  "name": "Rivest_Shamir_Adleman_Germain",
+                  "path": "competitions/glacierctf/2024/rounds/main/crypto/002-rivest-shamir-adleman-germain",
+                  "slug": "002-rivest-shamir-adleman-germain"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2024-main-crypto-003",
+                  "name": "signmeup",
+                  "path": "competitions/glacierctf/2024/rounds/main/crypto/003-signmeup",
+                  "slug": "003-signmeup"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2024-main-misc-001",
+                  "name": "FROST",
+                  "path": "competitions/glacierctf/2024/rounds/main/misc/001-frost",
+                  "slug": "001-frost"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2024-main-misc-002",
+                  "name": "FindMe",
+                  "path": "competitions/glacierctf/2024/rounds/main/misc/002-findme",
+                  "slug": "002-findme"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2024-main-misc-003",
+                  "name": "IcySlide",
+                  "path": "competitions/glacierctf/2024/rounds/main/misc/003-icyslide",
+                  "slug": "003-icyslide"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2024-main-misc-004",
+                  "name": "Korra",
+                  "path": "competitions/glacierctf/2024/rounds/main/misc/004-korra",
+                  "slug": "004-korra"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2024-main-misc-005",
+                  "name": "Schrodinger_Compiler",
+                  "path": "competitions/glacierctf/2024/rounds/main/misc/005-schrodinger-compiler",
+                  "slug": "005-schrodinger-compiler"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2024-main-misc-006",
+                  "name": "typstastic",
+                  "path": "competitions/glacierctf/2024/rounds/main/misc/006-typstastic",
+                  "slug": "006-typstastic"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2024-main-pwn-001",
+                  "name": "Genie_in_an_ELF",
+                  "path": "competitions/glacierctf/2024/rounds/main/pwn/001-genie-in-an-elf",
+                  "slug": "001-genie-in-an-elf"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2024-main-pwn-002",
+                  "name": "LetterBox",
+                  "path": "competitions/glacierctf/2024/rounds/main/pwn/002-letterbox",
+                  "slug": "002-letterbox"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2024-main-pwn-003",
+                  "name": "Snow_Globe",
+                  "path": "competitions/glacierctf/2024/rounds/main/pwn/003-snow-globe",
+                  "slug": "003-snow-globe"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2024-main-pwn-004",
+                  "name": "static_notes",
+                  "path": "competitions/glacierctf/2024/rounds/main/pwn/004-static-notes",
+                  "slug": "004-static-notes"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2024-main-pwn-005",
+                  "name": "wasmwbw",
+                  "path": "competitions/glacierctf/2024/rounds/main/pwn/005-wasmwbw",
+                  "slug": "005-wasmwbw"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2024-main-rev-001",
+                  "name": "Critically_Acclaimed",
+                  "path": "competitions/glacierctf/2024/rounds/main/rev/001-critically-acclaimed",
+                  "slug": "001-critically-acclaimed"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2024-main-rev-002",
+                  "name": "Ramo",
+                  "path": "competitions/glacierctf/2024/rounds/main/rev/002-ramo",
+                  "slug": "002-ramo"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2024-main-rev-003",
+                  "name": "WeirdRedundancy",
+                  "path": "competitions/glacierctf/2024/rounds/main/rev/003-weirdredundancy",
+                  "slug": "003-weirdredundancy"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2024-main-rev-004",
+                  "name": "ksmaze",
+                  "path": "competitions/glacierctf/2024/rounds/main/rev/004-ksmaze",
+                  "slug": "004-ksmaze"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2024-main-rev-005",
+                  "name": "qamu",
+                  "path": "competitions/glacierctf/2024/rounds/main/rev/005-qamu",
+                  "slug": "005-qamu"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2024-main-web-001",
+                  "name": "Fuzzybytes",
+                  "path": "competitions/glacierctf/2024/rounds/main/web/001-fuzzybytes",
+                  "slug": "001-fuzzybytes"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2024-main-web-002",
+                  "name": "GlacierChat",
+                  "path": "competitions/glacierctf/2024/rounds/main/web/002-glacierchat",
+                  "slug": "002-glacierchat"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2024-main-web-003",
+                  "name": "SkiData",
+                  "path": "competitions/glacierctf/2024/rounds/main/web/003-skidata",
+                  "slug": "003-skidata"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/glacierctf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "GlacierCTF 2025",
+          "path": "competitions/glacierctf/2025",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2025-main-crypto-001",
+                  "name": "AES_zippy",
+                  "path": "competitions/glacierctf/2025/rounds/main/crypto/001-aes-zippy",
+                  "slug": "001-aes-zippy"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2025-main-crypto-002",
+                  "name": "C.M.P.R.W",
+                  "path": "competitions/glacierctf/2025/rounds/main/crypto/002-c-m-p-r-w",
+                  "slug": "002-c-m-p-r-w"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2025-main-crypto-003",
+                  "name": "Noisy_Neighbour",
+                  "path": "competitions/glacierctf/2025/rounds/main/crypto/003-noisy-neighbour",
+                  "slug": "003-noisy-neighbour"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2025-main-crypto-004",
+                  "name": "Secret_Sharing_Platfrom",
+                  "path": "competitions/glacierctf/2025/rounds/main/crypto/004-secret-sharing-platfrom",
+                  "slug": "004-secret-sharing-platfrom"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2025-main-crypto-005",
+                  "name": "hypercube",
+                  "path": "competitions/glacierctf/2025/rounds/main/crypto/005-hypercube",
+                  "slug": "005-hypercube"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2025-main-crypto-006",
+                  "name": "intro",
+                  "path": "competitions/glacierctf/2025/rounds/main/crypto/006-intro",
+                  "slug": "006-intro"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-001",
+                  "name": "IcySlide2",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/001-icyslide2",
+                  "slug": "001-icyslide2"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-002",
+                  "name": "RFC_1035",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/002-rfc-1035",
+                  "slug": "002-rfc-1035"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-003",
+                  "name": "Repo_Viewer",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/003-repo-viewer",
+                  "slug": "003-repo-viewer"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-004",
+                  "name": "Repo_Viewer_Revenge",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/004-repo-viewer-revenge",
+                  "slug": "004-repo-viewer-revenge"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-005",
+                  "name": "Typst_Lotto",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/005-typst-lotto",
+                  "slug": "005-typst-lotto"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-006",
+                  "name": "best_food",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/006-best-food",
+                  "slug": "006-best-food"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-007",
+                  "name": "findme_v2",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/007-findme-v2",
+                  "slug": "007-findme-v2"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-008",
+                  "name": "gitresethard",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/008-gitresethard",
+                  "slug": "008-gitresethard"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2025-main-misc-009",
+                  "name": "typstmk",
+                  "path": "competitions/glacierctf/2025/rounds/main/misc/009-typstmk",
+                  "slug": "009-typstmk"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2025-main-pwn-001",
+                  "name": "Flip_Flip_Hooray",
+                  "path": "competitions/glacierctf/2025/rounds/main/pwn/001-flip-flip-hooray",
+                  "slug": "001-flip-flip-hooray"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2025-main-pwn-002",
+                  "name": "Hyprice",
+                  "path": "competitions/glacierctf/2025/rounds/main/pwn/002-hyprice",
+                  "slug": "002-hyprice"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2025-main-pwn-003",
+                  "name": "Writergate",
+                  "path": "competitions/glacierctf/2025/rounds/main/pwn/003-writergate",
+                  "slug": "003-writergate"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2025-main-pwn-004",
+                  "name": "Writergate_Warmup",
+                  "path": "competitions/glacierctf/2025/rounds/main/pwn/004-writergate-warmup",
+                  "slug": "004-writergate-warmup"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2025-main-pwn-005",
+                  "name": "intro",
+                  "path": "competitions/glacierctf/2025/rounds/main/pwn/005-intro",
+                  "slug": "005-intro"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2025-main-pwn-006",
+                  "name": "notally_safe",
+                  "path": "competitions/glacierctf/2025/rounds/main/pwn/006-notally-safe",
+                  "slug": "006-notally-safe"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2025-main-rev-001",
+                  "name": "C2",
+                  "path": "competitions/glacierctf/2025/rounds/main/rev/001-c2",
+                  "slug": "001-c2"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2025-main-rev-002",
+                  "name": "CriticallyAcclaimed_Extreme",
+                  "path": "competitions/glacierctf/2025/rounds/main/rev/002-criticallyacclaimed-extreme",
+                  "slug": "002-criticallyacclaimed-extreme"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2025-main-rev-003",
+                  "name": "Wisdom",
+                  "path": "competitions/glacierctf/2025/rounds/main/rev/003-wisdom",
+                  "slug": "003-wisdom"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2025-main-rev-004",
+                  "name": "awesomeNESs",
+                  "path": "competitions/glacierctf/2025/rounds/main/rev/004-awesomeness",
+                  "slug": "004-awesomeness"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2025-main-rev-005",
+                  "name": "guessy_timezones",
+                  "path": "competitions/glacierctf/2025/rounds/main/rev/005-guessy-timezones",
+                  "slug": "005-guessy-timezones"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2025-main-rev-006",
+                  "name": "intro",
+                  "path": "competitions/glacierctf/2025/rounds/main/rev/006-intro",
+                  "slug": "006-intro"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2025-main-web-001",
+                  "name": "Glacier_AI_Store",
+                  "path": "competitions/glacierctf/2025/rounds/main/web/001-glacier-ai-store",
+                  "slug": "001-glacier-ai-store"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2025-main-web-002",
+                  "name": "Glacier_Echo",
+                  "path": "competitions/glacierctf/2025/rounds/main/web/002-glacier-echo",
+                  "slug": "002-glacier-echo"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2025-main-web-003",
+                  "name": "Glacier_Profiles",
+                  "path": "competitions/glacierctf/2025/rounds/main/web/003-glacier-profiles",
+                  "slug": "003-glacier-profiles"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2025-main-web-004",
+                  "name": "Glacier_ToDo",
+                  "path": "competitions/glacierctf/2025/rounds/main/web/004-glacier-todo",
+                  "slug": "004-glacier-todo"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2025-main-web-005",
+                  "name": "intro",
+                  "path": "competitions/glacierctf/2025/rounds/main/web/005-intro",
+                  "slug": "005-intro"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/glacierctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "GlacierCTF 2026",
+          "path": "competitions/glacierctf/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2026-main-crypto-001",
+                  "name": "CSI_HASH",
+                  "path": "competitions/glacierctf/2026/rounds/main/crypto/001-csi-hash",
+                  "slug": "001-csi-hash"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2026-main-crypto-002",
+                  "name": "Cold_Echo",
+                  "path": "competitions/glacierctf/2026/rounds/main/crypto/002-cold-echo",
+                  "slug": "002-cold-echo"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2026-main-crypto-003",
+                  "name": "Decipher_Stage_1",
+                  "path": "competitions/glacierctf/2026/rounds/main/crypto/003-decipher-stage-1",
+                  "slug": "003-decipher-stage-1"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2026-main-crypto-004",
+                  "name": "Decipher_Stage_2",
+                  "path": "competitions/glacierctf/2026/rounds/main/crypto/004-decipher-stage-2",
+                  "slug": "004-decipher-stage-2"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2026-main-crypto-005",
+                  "name": "El_Cl_sico",
+                  "path": "competitions/glacierctf/2026/rounds/main/crypto/005-el-cl-sico",
+                  "slug": "005-el-cl-sico"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2026-main-crypto-006",
+                  "name": "More_EXP",
+                  "path": "competitions/glacierctf/2026/rounds/main/crypto/006-more-exp",
+                  "slug": "006-more-exp"
+                },
+                {
+                  "category": "crypto",
+                  "id": "glacierctf-2026-main-crypto-007",
+                  "name": "Twisted_Vigenere",
+                  "path": "competitions/glacierctf/2026/rounds/main/crypto/007-twisted-vigenere",
+                  "slug": "007-twisted-vigenere"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2026-main-misc-001",
+                  "name": "Cold_Storage",
+                  "path": "competitions/glacierctf/2026/rounds/main/misc/001-cold-storage",
+                  "slug": "001-cold-storage"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2026-main-misc-002",
+                  "name": "Dabas_Sound",
+                  "path": "competitions/glacierctf/2026/rounds/main/misc/002-dabas-sound",
+                  "slug": "002-dabas-sound"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2026-main-misc-003",
+                  "name": "Flagpression",
+                  "path": "competitions/glacierctf/2026/rounds/main/misc/003-flagpression",
+                  "slug": "003-flagpression"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2026-main-misc-004",
+                  "name": "Orbital_Privacy_Screwer",
+                  "path": "competitions/glacierctf/2026/rounds/main/misc/004-orbital-privacy-screwer",
+                  "slug": "004-orbital-privacy-screwer"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2026-main-misc-005",
+                  "name": "Sensory_Box",
+                  "path": "competitions/glacierctf/2026/rounds/main/misc/005-sensory-box",
+                  "slug": "005-sensory-box"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2026-main-misc-006",
+                  "name": "kleak",
+                  "path": "competitions/glacierctf/2026/rounds/main/misc/006-kleak",
+                  "slug": "006-kleak"
+                },
+                {
+                  "category": "misc",
+                  "id": "glacierctf-2026-main-misc-007",
+                  "name": "thin_ice",
+                  "path": "competitions/glacierctf/2026/rounds/main/misc/007-thin-ice",
+                  "slug": "007-thin-ice"
+                },
+                {
+                  "category": "osint",
+                  "id": "glacierctf-2026-main-osint-001",
+                  "name": "Flag_on_the_flag",
+                  "path": "competitions/glacierctf/2026/rounds/main/osint/001-flag-on-the-flag",
+                  "slug": "001-flag-on-the-flag"
+                },
+                {
+                  "category": "osint",
+                  "id": "glacierctf-2026-main-osint-002",
+                  "name": "find_me_if_you_can",
+                  "path": "competitions/glacierctf/2026/rounds/main/osint/002-find-me-if-you-can",
+                  "slug": "002-find-me-if-you-can"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2026-main-pwn-001",
+                  "name": "Glacier_Catch",
+                  "path": "competitions/glacierctf/2026/rounds/main/pwn/001-glacier-catch",
+                  "slug": "001-glacier-catch"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2026-main-pwn-002",
+                  "name": "Glacier_Hologram",
+                  "path": "competitions/glacierctf/2026/rounds/main/pwn/002-glacier-hologram",
+                  "slug": "002-glacier-hologram"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2026-main-pwn-003",
+                  "name": "brainrot",
+                  "path": "competitions/glacierctf/2026/rounds/main/pwn/003-brainrot",
+                  "slug": "003-brainrot"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2026-main-pwn-004",
+                  "name": "brainrot_revenge",
+                  "path": "competitions/glacierctf/2026/rounds/main/pwn/004-brainrot-revenge",
+                  "slug": "004-brainrot-revenge"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2026-main-pwn-005",
+                  "name": "kdream",
+                  "path": "competitions/glacierctf/2026/rounds/main/pwn/005-kdream",
+                  "slug": "005-kdream"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2026-main-pwn-006",
+                  "name": "ntfs3rot",
+                  "path": "competitions/glacierctf/2026/rounds/main/pwn/006-ntfs3rot",
+                  "slug": "006-ntfs3rot"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2026-main-pwn-007",
+                  "name": "pocket_calculator",
+                  "path": "competitions/glacierctf/2026/rounds/main/pwn/007-pocket-calculator",
+                  "slug": "007-pocket-calculator"
+                },
+                {
+                  "category": "pwn",
+                  "id": "glacierctf-2026-main-pwn-008",
+                  "name": "printfuck",
+                  "path": "competitions/glacierctf/2026/rounds/main/pwn/008-printfuck",
+                  "slug": "008-printfuck"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2026-main-rev-001",
+                  "name": "Flagchecker",
+                  "path": "competitions/glacierctf/2026/rounds/main/rev/001-flagchecker",
+                  "slug": "001-flagchecker"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2026-main-rev-002",
+                  "name": "Frostgate_License_Manager",
+                  "path": "competitions/glacierctf/2026/rounds/main/rev/002-frostgate-license-manager",
+                  "slug": "002-frostgate-license-manager"
+                },
+                {
+                  "category": "rev",
+                  "id": "glacierctf-2026-main-rev-003",
+                  "name": "mircosoft",
+                  "path": "competitions/glacierctf/2026/rounds/main/rev/003-mircosoft",
+                  "slug": "003-mircosoft"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2026-main-web-001",
+                  "name": "Frozen_Query",
+                  "path": "competitions/glacierctf/2026/rounds/main/web/001-frozen-query",
+                  "slug": "001-frozen-query"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2026-main-web-002",
+                  "name": "LosVault",
+                  "path": "competitions/glacierctf/2026/rounds/main/web/002-losvault",
+                  "slug": "002-losvault"
+                },
+                {
+                  "category": "web",
+                  "id": "glacierctf-2026-main-web-003",
+                  "name": "Team_Check",
+                  "path": "competitions/glacierctf/2026/rounds/main/web/003-team-check",
+                  "slug": "003-team-check"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/glacierctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "glacierctf",
+      "name": "GlacierCTF",
+      "path": "competitions/glacierctf"
+    }
+  ],
   "schema_version": "1.0"
 }
