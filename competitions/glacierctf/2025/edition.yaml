@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: glacierctf-2025
+competition_id: glacierctf
+year: 2025
+name: GlacierCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-11-22'
+  end: '2025-11-23'
+statistics:
+  participant_count: 119
+  challenge_count: null
+references:
+- title: CTFtime event 2714
+  url: https://ctftime.org/event/2714/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GlacierCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
